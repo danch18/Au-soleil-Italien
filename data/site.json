@@ -36,10 +36,10 @@
       "zh": "午餐和晚餐"
     },
     "closed": {
-      "fr": "Fermé dimanche & lundi",
-      "en": "Closed Sunday & Monday",
-      "es": "Cerrado domingo y lunes",
-      "zh": "周日和周一休息"
+      "fr": "Dimanche : 18 h 30 à 21 h 30, à emporter uniquement. Lundi : fermé.",
+      "en": "Sunday: 6:30 pm to 9:30 pm, takeaway only. Monday: closed.",
+      "es": "Domingo: de 18:30 a 21:30, solo para llevar. Lunes: cerrado.",
+      "zh": "周日：18:30至21:30，仅限外卖。周一：休息。"
     }
   },
   "nav": [
